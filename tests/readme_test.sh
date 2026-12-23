@@ -16,6 +16,7 @@ assert_contains() {
 
 assert_contains "/bin/bash -c \"\$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)\""
 assert_contains 'brew bundle --file ./Brewfile'
+assert_contains './setup-server.sh'
 assert_contains "eval \"\$(/opt/homebrew/bin/brew shellenv)\""
 assert_contains "eval \"\$(/usr/local/bin/brew shellenv)\""
 assert_contains './apply.sh'
