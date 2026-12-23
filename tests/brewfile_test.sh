@@ -23,8 +23,8 @@ assert_formula() {
   fi
 }
 
-if [ "$(grep -c '^cask ' Brewfile)" -ne 7 ]; then
-  printf 'Brewfile must contain exactly seven casks\n' >&2
+if [ "$(grep -c '^cask ' Brewfile)" -ne 9 ]; then
+  printf 'Brewfile must contain exactly nine casks\n' >&2
   exit 1
 fi
 if [ "$(grep -c '^brew ' Brewfile)" -ne 1 ]; then
@@ -34,6 +34,8 @@ fi
 
 assert_cask google-chrome
 assert_cask chatgpt
+assert_cask antigravity
+assert_cask antigravity-cli
 assert_cask tailscale-app
 assert_cask docker-desktop
 assert_cask iterm2

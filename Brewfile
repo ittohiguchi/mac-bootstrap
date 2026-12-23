@@ -2,6 +2,8 @@ brew "gh"
 
 cask "google-chrome"
 cask "chatgpt"
+cask "antigravity"
+cask "antigravity-cli"
 cask "tailscale-app"
 cask "docker-desktop"
 cask "iterm2"
