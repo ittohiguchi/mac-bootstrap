@@ -10,3 +10,6 @@
 *.mobileprovision
 private/
 secrets/
+
+*.pub
+authorized_keys
